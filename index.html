@@ -1,0 +1,1552 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#ebdec2" />
+    <meta
+      name="description"
+      content="Folvra, a project ledger for independent studios."
+    />
+    <link rel="icon" href="./art/monogram.webp" type="image/webp" />
+
+    <title>Commission — Folvra</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="gallery-wall">
+      <button
+        class="tour-trigger"
+        aria-label="Play the 33-second walkthrough"
+        title="Play walkthrough (P)"
+      >
+        <span>Play walkthrough · P</span></button
+      ><a href="#platform" class="skip-to-ledger">Skip to the ledger</a>
+      <main class="page" id="page" tabindex="-1" aria-label="Folvra">
+        <div class="page-content">
+          <section
+            class="hf-story"
+            id="home"
+            aria-labelledby="commission-title"
+          >
+            <div class="hf-stage">
+              <header class="topbar">
+                <a class="wordmark" href="#home" aria-label="Folvra home"
+                  ><img src="./art/wordmark.webp" alt="folvra"
+                /></a>
+                <nav class="primary-nav" aria-label="Main navigation">
+                  <a href="#platform">Ledger</a><a href="#solutions">Workflow</a
+                  ><a href="#transfers">Handoffs</a
+                  ><a href="#company">Studio notes</a>
+                </nav>
+                <div class="nav-actions">
+                  <button class="nav-pill solid" data-dialog="login">
+                    Demo</button
+                  ><button class="nav-pill contact-nav" data-dialog="contact">
+                    Inquire</button
+                  ><button
+                    class="menu-button"
+                    aria-expanded="false"
+                    aria-controls="mobile-menu"
+                    aria-label="Open menu"
+                  >
+                    <span></span><span></span>
+                  </button>
+                </div>
+                <nav id="mobile-menu" aria-label="Mobile navigation" hidden="">
+                  <a href="#platform">Ledger</a><a href="#solutions">Workflow</a
+                  ><a href="#transfers">Handoffs</a
+                  ><a href="#company">Studio notes</a
+                  ><button data-dialog="contact">Inquire</button>
+                </nav>
+              </header>
+              <div class="hf-spread">
+                <div class="hf-paper-print" aria-hidden="true">
+                  <div class="hf-security-seal"></div>
+                  <div class="hf-ledger-ruling"></div>
+                  <div class="hf-security-light"></div>
+                  <div class="hf-latent-ink">
+                    <span>FOLVRA / COMMISSION 24,800</span
+                    ><span>ADVANCE 9,600 / BALANCE 15,200</span
+                    ><span>FOLVRA / COMMISSION 24,800</span
+                    ><span>ADVANCE 9,600 / BALANCE 15,200</span
+                    ><span>FOLVRA / COMMISSION 24,800</span
+                    ><span>ADVANCE 9,600 / BALANCE 15,200</span
+                    ><span>FOLVRA / COMMISSION 24,800</span
+                    ><span>ADVANCE 9,600 / BALANCE 15,200</span
+                    ><span>FOLVRA / COMMISSION 24,800</span
+                    ><span>ADVANCE 9,600 / BALANCE 15,200</span
+                    ><span>FOLVRA / COMMISSION 24,800</span
+                    ><span>ADVANCE 9,600 / BALANCE 15,200</span>
+                  </div>
+                  <div class="hf-reading-line"></div>
+                </div>
+                <div class="hf-opening">
+                  <div class="hf-title">
+                    <p class="overline">The studio ledger</p>
+                    <h1 id="commission-title">Commission</h1>
+                  </div>
+                  <div
+                    class="hf-art"
+                    role="img"
+                    aria-label="A human hand on the right passes an ochre purse to an open mechanical hand on the left."
+                  >
+                    <div class="hf-hands">
+                      <div class="hf-robot">
+                        <i class="hf-support" aria-hidden="true"></i
+                        ><i class="hf-cradle" aria-hidden="true"></i
+                        ><img
+                          src="./art/handoff-robot-bleed.webp"
+                          alt=""
+                          data-finish="steel"
+                          fetchpriority="high"
+                        /><img
+                          src="./art/hand-clockwork-bleed.webp"
+                          alt=""
+                          data-finish="clockwork"
+                          hidden=""
+                          fetchpriority="auto"
+                        /><img
+                          src="./art/hand-porcelain-bleed.webp"
+                          alt=""
+                          data-finish="porcelain"
+                          hidden=""
+                          fetchpriority="auto"
+                        /><i class="hf-contact-shadow" aria-hidden="true"></i>
+                      </div>
+                      <img
+                        class="hf-human"
+                        src="./art/handoff-human-bleed.webp"
+                        alt=""
+                        fetchpriority="high"
+                      /><img
+                        class="hf-pouch"
+                        src="./art/handoff-pouch.webp"
+                        alt=""
+                        fetchpriority="high"
+                      />
+                      <div class="hf-robot hf-finger" aria-hidden="true">
+                        <img alt="" />
+                      </div>
+                    </div>
+                  </div>
+                  <fieldset class="hf-hand-picker">
+                    <legend>Hand finish</legend>
+                    <div>
+                      <label
+                        ><input
+                          type="radio"
+                          name="robot-hand"
+                          checked=""
+                          value="steel"
+                        /><span>Steel</span></label
+                      ><label
+                        ><input
+                          type="radio"
+                          name="robot-hand"
+                          value="clockwork"
+                        /><span>Clockwork</span></label
+                      ><label
+                        ><input
+                          type="radio"
+                          name="robot-hand"
+                          value="porcelain"
+                        /><span>Porcelain</span></label
+                      >
+                    </div>
+                  </fieldset>
+                  <div class="hf-opening-foot">
+                    <p>
+                      A studio commission, from the first advance to the final
+                      payment.
+                    </p>
+                    <a href="#solutions" class="hf-follow"
+                      >Follow the advance <span aria-hidden="true">↓</span></a
+                    >
+                  </div>
+                </div>
+                <div
+                  class="hf-static-coins"
+                  role="img"
+                  aria-label="The pouch opens into seven Folvra coins."
+                >
+                  <i aria-hidden="true"></i><i aria-hidden="true"></i
+                  ><i aria-hidden="true"></i><i aria-hidden="true"></i
+                  ><i aria-hidden="true"></i><i aria-hidden="true"></i
+                  ><i aria-hidden="true"></i>
+                </div>
+                <section class="hf-work" aria-labelledby="sv-title">
+                  <img
+                    class="hf-artist"
+                    src="./art/services-figure.webp"
+                    width="1944"
+                    height="1343"
+                    alt="A woman in a slate-blue gown records the advance on her laptop."
+                  />
+                  <div class="hf-work-copy">
+                    <p class="overline">Working methods</p>
+                    <h2 id="sv-title" tabindex="-1">Workflow</h2>
+                    <p class="hf-description">
+                      The advance lands in the studio ledger. The artist can
+                      book materials and begin work.
+                    </p>
+                    <div class="hf-posting">
+                      <p
+                        class="commission-state"
+                        role="status"
+                        aria-live="polite"
+                      >
+                        Architectural study · $24,800 fee
+                      </p>
+                      <div>
+                        <button
+                          id="commission-advance"
+                          class="action-pill"
+                          type="button"
+                        >
+                          Record $9,600 advance</button
+                        ><a href="#platform"
+                          >Open the ledger <span aria-hidden="true">↓</span></a
+                        >
+                      </div>
+                    </div>
+                  </div>
+                </section>
+                <div class="hf-money" aria-hidden="true">
+                  <img class="hf-mint" src="./art/studio-token.webp" alt="" /><i
+                    class="hf-token"
+                  ></i
+                  ><i class="hf-token"></i><i class="hf-token"></i
+                  ><i class="hf-token"></i><i class="hf-token"></i
+                  ><i class="hf-token"></i><i class="hf-token"></i>
+                </div>
+              </div>
+            </div>
+            <div class="hf-destination" id="solutions" aria-hidden="true"></div>
+          </section>
+          <section class="hf-register" aria-labelledby="studio-register-title">
+            <div class="hf-register-heading">
+              <h2 id="studio-register-title">Studio register</h2>
+              <span>Folvra ledger / Vol. I</span>
+            </div>
+            <ol class="hf-register-list">
+              <li>
+                <div class="hf-file-no"><span>Folio</span><span>01</span></div>
+                <img src="./art/partner5.webp" alt="Brindlefold" /><span
+                  class="hf-discipline"
+                  >Print editions</span
+                >
+              </li>
+              <li>
+                <div class="hf-file-no"><span>Folio</span><span>02</span></div>
+                <img src="./art/partner0.webp" alt="Ternwick" /><span
+                  class="hf-discipline"
+                  >Type foundry</span
+                >
+              </li>
+              <li>
+                <div class="hf-file-no"><span>Folio</span><span>03</span></div>
+                <img src="./art/partner1.webp" alt="Veysett" /><span
+                  class="hf-discipline"
+                  >Motion studio</span
+                >
+              </li>
+              <li>
+                <div class="hf-file-no"><span>Folio</span><span>04</span></div>
+                <img src="./art/partner2.webp" alt="Orriven" /><span
+                  class="hf-discipline"
+                  >Architecture</span
+                >
+              </li>
+              <li>
+                <div class="hf-file-no"><span>Folio</span><span>05</span></div>
+                <img src="./art/partner3.webp" alt="Sablequay" /><span
+                  class="hf-discipline"
+                  >Set design</span
+                >
+              </li>
+              <li>
+                <div class="hf-file-no"><span>Folio</span><span>06</span></div>
+                <img src="./art/partner4.webp" alt="Kelmora" /><span
+                  class="hf-discipline"
+                  >Photography</span
+                >
+              </li>
+            </ol>
+          </section>
+          <section class="ap-section" id="platform" aria-labelledby="ap-title">
+            <div class="ap-heading ap-reveal">
+              <div class="ap-copy">
+                <p class="ap-label">// Project accounts</p>
+                <h2 id="ap-title" data-scroll="" class="ink-title">Ledger</h2>
+              </div>
+              <p class="ap-intro">
+                Open a job to see the advance, the production budget, and the
+                invoices still waiting to clear.
+              </p>
+            </div>
+            <div
+              class="ap-feature-grid"
+              data-scroll=""
+              data-scroll-css-progress=""
+            >
+              <article class="ap-feature ap-ruins ap-reveal">
+                <div class="ap-market demo-window">
+                  <div class="widget-heading">
+                    <span class="ap-mini">Job budget</span
+                    ><button
+                      type="button"
+                      class="demo-play"
+                      data-demo-name="budget"
+                      aria-label="Pause budget demo"
+                      title="Pause budget demo"
+                    >
+                      <span aria-hidden="true"></span>
+                    </button>
+                  </div>
+                  <div
+                    class="ap-order"
+                    role="group"
+                    aria-label="Production budget category"
+                  >
+                    <button aria-pressed="true" title="Print budget">
+                      Print</button
+                    ><button aria-pressed="false" title="Film budget">
+                      Film</button
+                    ><button aria-pressed="false" title="Audio budget">
+                      Audio
+                    </button>
+                  </div>
+                  <div class="ap-market-info">
+                    <div class="ap-ticker">
+                      <span class="ap-mini">Allocation</span>
+                      <button
+                        class="ap-star"
+                        aria-label="Star this budget"
+                        aria-pressed="false"
+                      >
+                        ☆
+                      </button>
+                    </div>
+                    <div class="ap-price">
+                      <span class="budget-amount">$18,640.00</span>
+                      <small>USD</small>
+                    </div>
+                    <div class="budget-meter" aria-hidden="true"><i></i></div>
+                    <div class="ap-market-grid">
+                      <div>
+                        <small>Committed</small
+                        ><span data-budget="0">$12,480.00</span>
+                      </div>
+                      <div>
+                        <small>Available</small
+                        ><span data-budget="1">$6,160.00</span>
+                      </div>
+                      <div>
+                        <small>Suppliers</small><span data-budget="2">7</span>
+                      </div>
+                      <div>
+                        <small>Purchase orders</small
+                        ><span data-budget="3">16</span>
+                      </div>
+                      <div>
+                        <small>Lead studio</small
+                        ><span data-budget="4">Brindlefold</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="ap-caption">
+                  <p class="ap-label">// Production planning</p>
+                  <h3>Job budgets</h3>
+                </div>
+              </article>
+              <article class="ap-feature ap-lake ap-reveal">
+                <div
+                  class="water-plate lake-water"
+                  aria-hidden="true"
+                  data-mask="./art/lake-mask.png"
+                >
+                  <img
+                    decoding="async"
+                    alt=""
+                    src="./art/lake-water.webp"
+                  /><canvas></canvas>
+                </div>
+                <div class="currency-window demo-window">
+                  <div class="widget-heading">
+                    <span class="ap-mini">Invoice currency</span
+                    ><button
+                      type="button"
+                      class="demo-play"
+                      data-demo-name="currency"
+                      aria-label="Pause currency demo"
+                      title="Pause currency demo"
+                    >
+                      <span aria-hidden="true"></span>
+                    </button>
+                  </div>
+                  <div class="converted">
+                    <span class="converted-value">$1,250.00</span
+                    ><span class="converted-code">USD</span>
+                  </div>
+                  <p class="currency-source">USD 1,250 · sample rates</p>
+                  <div
+                    class="ap-currency"
+                    role="group"
+                    aria-label="Preview account currency"
+                  >
+                    <button aria-pressed="true">
+                      <i>$</i><strong>USD</strong><small>US dollar</small
+                      ><span>✓</span></button
+                    ><button aria-pressed="false">
+                      <i>€</i><strong>EUR</strong><small>Euro</small
+                      ><span>✓</span></button
+                    ><button aria-pressed="false">
+                      <i>£</i><strong>GBP</strong><small>British pound</small
+                      ><span>✓</span></button
+                    ><button aria-pressed="false">
+                      <i>¥</i><strong>JPY</strong><small>Japanese yen</small
+                      ><span>✓</span></button
+                    ><button aria-pressed="false">
+                      <i>C$</i><strong>CAD</strong><small>Canadian dollar</small
+                      ><span>✓</span>
+                    </button>
+                  </div>
+                </div>
+                <div class="ap-caption">
+                  <p class="ap-label">// Studio accounts</p>
+                  <h3>Currencies</h3>
+                </div>
+              </article>
+            </div>
+            <div
+              class="ap-showcase ap-reveal"
+              data-scroll=""
+              data-scroll-css-progress=""
+              aria-label="Folvra sample studio ledger"
+            >
+              <div
+                class="water-plate harbor-water"
+                aria-hidden="true"
+                data-mask="./art/harbor-mask.png"
+              >
+                <img
+                  decoding="async"
+                  alt=""
+                  src="./art/harbor-water.webp"
+                /><canvas></canvas>
+              </div>
+              <div
+                class="ap-dash demo-window"
+                aria-label="Interactive studio ledger"
+              >
+                <div class="ap-dashbar">
+                  <b class="ap-name"
+                    ><img src="./art/wordmark.webp" alt="Folvra" /></b
+                  ><span class="demo-indicator">Studio demo</span
+                  ><button
+                    type="button"
+                    class="demo-play"
+                    data-demo-name="ledger"
+                    aria-label="Pause ledger demo"
+                    title="Pause ledger demo"
+                  >
+                    <span aria-hidden="true"></span>
+                  </button>
+                </div>
+                <div class="ap-surface">
+                  <div class="demo-heading">
+                    <strong>Studio ledger</strong>
+                    <div
+                      class="ap-years ap-pills"
+                      role="group"
+                      aria-label="Reporting quarter"
+                    >
+                      <button aria-pressed="true">Q3</button
+                      ><button aria-pressed="false">Q2</button
+                      ><button aria-pressed="false">Q1</button>
+                    </div>
+                  </div>
+                  <div
+                    class="ledger-views"
+                    role="group"
+                    aria-label="Ledger view"
+                  >
+                    <button
+                      type="button"
+                      data-view="balance"
+                      aria-controls="view-balance"
+                      aria-pressed="true"
+                    >
+                      Balance</button
+                    ><button
+                      type="button"
+                      data-view="receipts"
+                      aria-controls="view-receipts"
+                      aria-pressed="false"
+                    >
+                      Receipts</button
+                    ><button
+                      type="button"
+                      data-view="invoice"
+                      aria-controls="view-invoice"
+                      aria-pressed="false"
+                    >
+                      Invoice
+                    </button>
+                  </div>
+                  <div class="pane-stack">
+                    <div id="view-balance" class="ledger-pane">
+                      <div class="ap-balance">
+                        <span class="ap-mini">Available funds</span>
+                        <div class="ap-amount">
+                          <span class="ap-balance-value">$84,760</span
+                          ><em>.52</em><small>US dollar</small>
+                        </div>
+                      </div>
+                      <div class="ap-stat-grid">
+                        <div>
+                          <i class="ap-mini">Client receipts</i
+                          ><span data-ap-stat="received">$142,880.00</span>
+                        </div>
+                        <div>
+                          <i class="ap-mini">Production costs</i
+                          ><span data-ap-stat="spent">$112,619.48</span>
+                        </div>
+                        <div>
+                          <i class="ap-mini">Opening funds</i
+                          ><span data-ap-stat="opening">$54,500.00</span>
+                        </div>
+                      </div>
+                      <div class="ap-allocation">
+                        <b>Envelopes</b>
+                        <div class="ap-columns">
+                          <div style="--h: 49.76%; --t: #e5e5e5">
+                            <span
+                              ><strong>OPS</strong> Operating
+                              <em
+                                ><output data-envelope="0"
+                                  >$42,180.20</output
+                                ></em
+                              ></span
+                            ><i></i>
+                          </div>
+                          <div style="--h: 33.53%; --t: #bfbfbf">
+                            <span
+                              ><strong>JOB</strong> Committed
+                              <em
+                                ><output data-envelope="1"
+                                  >$28,420.00</output
+                                ></em
+                              ></span
+                            ><i></i>
+                          </div>
+                          <div style="--h: 16.71%; --t: #aaa">
+                            <span
+                              ><strong>BUF</strong> Reserve
+                              <em
+                                ><output data-envelope="2"
+                                  >$14,160.32</output
+                                ></em
+                              ></span
+                            ><i></i>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div id="view-receipts" class="ledger-pane" hidden="">
+                      <p class="advance-receipt" hidden>
+                        Sep 30 · Architectural study <strong>+$9,600.00</strong>
+                      </p>
+                      <div class="ap-value-chart">
+                        <div class="ap-chart-head">
+                          <div>
+                            <span class="ap-mini receipt-label">Receipts</span
+                            ><span class="ap-chart-amount">$3,842.75</span>
+                          </div>
+                          <div
+                            class="ap-windows ap-pills"
+                            role="group"
+                            aria-label="Chart interval"
+                          >
+                            <button aria-pressed="true">All</button
+                            ><button aria-pressed="false">1H</button
+                            ><button aria-pressed="false">1D</button
+                            ><button aria-pressed="false">1W</button
+                            ><button aria-pressed="false">1Y</button>
+                          </div>
+                        </div>
+                        <div class="ap-chart-body">
+                          <div class="plot-wrap">
+                            <svg
+                              class="ap-plot"
+                              viewBox="0 0 500 110"
+                              preserveAspectRatio="none"
+                              role="img"
+                              aria-label="Studio receipts over time"
+                            >
+                              <defs>
+                                <linearGradient
+                                  id="ap-bars-fill"
+                                  x1="0"
+                                  x2="1"
+                                  y1="0"
+                                  y2="0"
+                                >
+                                  <stop offset="0" stop-color="#b3b3b3"></stop>
+                                  <stop
+                                    offset=".58"
+                                    stop-color="#c3c3c3"
+                                  ></stop>
+                                  <stop
+                                    offset=".72"
+                                    stop-color="#e1e1e1"
+                                  ></stop>
+                                  <stop
+                                    offset=".88"
+                                    stop-color="#d1d1d1"
+                                  ></stop>
+                                  <stop offset="1" stop-color="#aaa"></stop>
+                                </linearGradient>
+                              </defs>
+                              <path
+                                class="ap-bars"
+                                opacity=".24"
+                                fill="url(#ap-bars-fill)"
+                              ></path>
+                              <path
+                                class="ap-trend"
+                                fill="none"
+                                stroke="#fff"
+                                stroke-width="1.1"
+                                vector-effect="non-scaling-stroke"
+                              ></path>
+                              <path
+                                class="sample-guide"
+                                stroke="#e3e3e3"
+                                opacity=".55"
+                                stroke-width="1"
+                                vector-effect="non-scaling-stroke"
+                                fill="none"
+                              ></path></svg
+                            ><i class="sample-dot" aria-hidden="true"></i
+                            ><input
+                              type="range"
+                              class="receipt-scrubber"
+                              min="0"
+                              max="174"
+                              aria-label="Explore receipts along the chart"
+                              value="112"
+                            />
+                          </div>
+                          <div class="ap-axis">
+                            <span>$4.8K</span><span>$4.0K</span
+                            ><span>$3.2K</span><span>$2.4K</span
+                            ><span>$1.6K</span>
+                          </div>
+                        </div>
+                        <div class="ap-ticks">
+                          <span>09:00</span><span>10:00</span><span>11:00</span
+                          ><span>12:00</span><span>13:00</span><span>14:00</span
+                          ><span>15:00</span><span>16:00</span
+                          ><span>17:00</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      id="view-invoice"
+                      class="ledger-pane invoice-pane"
+                      hidden=""
+                    >
+                      <div class="invoice-kicker">
+                        <span class="ap-mini">Supplier invoice</span
+                        ><span class="invoice-state">Received</span>
+                      </div>
+                      <div class="invoice-amount">$3,420.00</div>
+                      <dl class="invoice-fields">
+                        <div>
+                          <dt>Supplier</dt>
+                          <dd data-invoice="supplier">Ternwick</dd>
+                        </div>
+                        <div>
+                          <dt>Invoice</dt>
+                          <dd data-invoice="id">TW-824</dd>
+                        </div>
+                        <div>
+                          <dt>Job</dt>
+                          <dd data-invoice="job">BF-034</dd>
+                        </div>
+                      </dl>
+                      <div
+                        class="invoice-steps"
+                        role="list"
+                        aria-label="Invoice progress"
+                      >
+                        <span role="listitem">Received</span
+                        ><span role="listitem">Approved</span
+                        ><span role="listitem">Paid</span>
+                      </div>
+                      <button type="button" class="invoice-action">
+                        Approve invoice
+                      </button>
+                    </div>
+                  </div>
+                  <div class="ledger-foot">
+                    <span data-range="">Jul 1 – Sep 30</span><span>USD</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section
+            class="commission-folio"
+            id="architectural-study"
+            aria-labelledby="study-title"
+          >
+            <div class="study-plate">
+              <img
+                src="./assets/commission-original.webp"
+                width="1092"
+                height="900"
+                loading="lazy"
+                alt="A patron passes a gold purse to the architect beside her stone arch model."
+              />
+            </div>
+            <div class="study-account">
+              <p class="folio-label">Commission statement</p>
+              <h2 id="study-title">Architectural study</h2>
+              <dl>
+                <div>
+                  <dt>Agreed fee</dt>
+                  <dd>$24,800</dd>
+                </div>
+                <div>
+                  <dt>Advance received</dt>
+                  <dd id="study-received">$0</dd>
+                </div>
+                <div class="study-total">
+                  <dt>Balance due</dt>
+                  <dd id="study-balance">$24,800</dd>
+                </div>
+              </dl>
+              <a href="#solutions" class="study-link"
+                >View the advance <span aria-hidden="true">↗</span></a
+              >
+            </div>
+          </section>
+          <section
+            class="sv-section hf-methods"
+            id="methods"
+            aria-labelledby="hf-methods-title"
+          >
+            <h2 id="hf-methods-title" class="hf-methods-title">
+              Working methods
+            </h2>
+            <div
+              class="sv-cards"
+              data-scroll=""
+              data-scroll-css-progress=""
+              id="services-grid"
+            >
+              <article class="sv-card sv-appear" id="payment">
+                <span class="sv-index">01</span>
+                <h3>Client<br />Deposits</h3>
+                <img
+                  alt=""
+                  class="sv-object"
+                  src="./art/service-payment.webp"
+                  width="524"
+                  height="442"
+                />
+                <div class="sv-card-copy">
+                  <p class="sv-tag">Before the first shoot day.</p>
+                  <p>
+                    Match each advance to a signed estimate<br
+                      class="sv-desktop"
+                    />
+                    and see which clients still owe a deposit.
+                  </p>
+                </div>
+              </article>
+              <article class="sv-card sv-appear" id="accounts">
+                <span class="sv-index">02</span>
+                <h3>Project<br />Envelopes</h3>
+                <img
+                  alt=""
+                  class="sv-object"
+                  src="./art/service-accounts.webp"
+                  width="524"
+                  height="442"
+                />
+                <div class="sv-card-copy">
+                  <p class="sv-tag">One budget per commission.</p>
+                  <p>
+                    Reserve funds for materials, studio time,<br
+                      class="sv-desktop"
+                    />
+                    and freight before production begins.
+                  </p>
+                </div>
+              </article>
+              <article class="sv-card sv-appear" id="cost-journal">
+                <span class="sv-index">03</span>
+                <h3>Cost<br />Journal</h3>
+                <img
+                  alt=""
+                  class="sv-object"
+                  src="./art/service-ledger.webp"
+                  width="524"
+                  height="462"
+                />
+                <div class="sv-card-copy">
+                  <p class="sv-tag">Keep the receipts together.</p>
+                  <p>
+                    Attach each supplier bill to its job and<br
+                      class="sv-desktop"
+                    />
+                    compare the final cost with your quote.
+                  </p>
+                </div>
+              </article>
+              <article class="sv-card sv-appear" id="connectivity">
+                <span class="sv-index">04</span>
+                <h3>Crew<br />Handoffs</h3>
+                <img
+                  alt=""
+                  class="sv-object"
+                  src="./art/service-connectivity.webp"
+                  width="524"
+                  height="443"
+                />
+                <div class="sv-card-copy">
+                  <p class="sv-tag">Settle the last invoice.</p>
+                  <p>
+                    Send the bookkeeper a record of crew fees,<br
+                      class="sv-desktop"
+                    />
+                    cleared payments, and open balances.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </section>
+          <section
+            class="hero transfer-scene"
+            data-scroll=""
+            data-scroll-css-progress=""
+            id="transfers"
+            aria-labelledby="transfers-title"
+          >
+            <div class="hero-paper" aria-hidden="true"><canvas></canvas></div>
+            <div class="ledger-light" aria-hidden="true"><canvas></canvas></div>
+            <div class="hero-scene">
+              <img
+                class="hero-hand from-left"
+                src="./art/left.webp"
+                alt=""
+                decoding="sync"
+              /><img
+                class="hero-hand from-right"
+                src="./art/right.webp"
+                alt=""
+                decoding="sync"
+              />
+              <div
+                class="coin-arc"
+                role="group"
+                aria-label="Five studio coins transferring between two phones"
+              >
+                <button
+                  class="coin"
+                  aria-label="Spin coin 1"
+                  style="
+                    --coin-x: 37.2942cqw;
+                    --coin-y: 17.644cqw;
+                    --mobile-x: 35cqw;
+                    --mobile-y: 13.3cqw;
+                  "
+                >
+                  <img src="./art/studio-token.webp" alt="" /></button
+                ><button
+                  class="coin"
+                  aria-label="Spin coin 2"
+                  style="
+                    --coin-x: 43.4671cqw;
+                    --coin-y: 12.7572cqw;
+                    --mobile-x: 41cqw;
+                    --mobile-y: 8cqw;
+                  "
+                >
+                  <img src="./art/studio-token.webp" alt="" /></button
+                ><button
+                  class="coin"
+                  aria-label="Spin coin 3"
+                  style="
+                    --coin-x: 51.0288cqw;
+                    --coin-y: 13.3745cqw;
+                    --mobile-x: 51cqw;
+                    --mobile-y: 9cqw;
+                  "
+                >
+                  <img src="./art/studio-token.webp" alt="" /></button
+                ><button
+                  class="coin"
+                  aria-label="Spin coin 4"
+                  style="
+                    --coin-x: 58.3848cqw;
+                    --coin-y: 16.7181cqw;
+                    --mobile-x: 60cqw;
+                    --mobile-y: 13cqw;
+                  "
+                >
+                  <img src="./art/studio-token.webp" alt="" /></button
+                ><button
+                  class="coin"
+                  aria-label="Spin coin 5"
+                  style="
+                    --coin-x: 64.3004cqw;
+                    --coin-y: 20.5247cqw;
+                    --mobile-x: 65cqw;
+                    --mobile-y: 14.2cqw;
+                  "
+                >
+                  <img src="./art/studio-token.webp" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="transfer-copy">
+              <p class="overline">// Crew payments</p>
+              <h2 id="transfers-title" class="ink-title">Cash flow</h2>
+              <p>From client deposit to crew payment.</p>
+            </div>
+          </section>
+          <section
+            class="folio-edition"
+            id="edition-journal"
+            aria-labelledby="edition-title"
+          >
+            <header>
+              <h2 id="edition-title">One edition</h2>
+              <p class="folio-label">September journal</p>
+            </header>
+            <img
+              class="folio-frieze"
+              src="./art/folio-edition.webp"
+              alt="A printmaker lifts a proof in a sunlit workshop."
+              loading="lazy"
+            />
+            <fieldset class="folio-stages">
+              <legend class="folio-sr">Milestones in the commission</legend>
+              <div class="folio-stage">
+                <label
+                  ><input
+                    type="radio"
+                    aria-controls="milestone-04"
+                    name="folio-milestone"
+                  /><span class="folio-label">04 Sep</span
+                  ><span class="folio-stage-name">Commission</span></label
+                >
+                <div class="folio-entry" id="milestone-04">
+                  <h3>Estimate accepted</h3>
+                  <p>The studio books an edition of 240 prints.</p>
+                </div>
+              </div>
+              <div class="folio-stage">
+                <label
+                  ><input
+                    type="radio"
+                    aria-controls="milestone-10"
+                    name="folio-milestone"
+                    checked=""
+                  /><span class="folio-label">10 Sep</span
+                  ><span class="folio-stage-name">Proof</span></label
+                >
+                <div class="folio-entry" id="milestone-10">
+                  <h3>Proof signed</h3>
+                  <p>The printer pulls the first impression.</p>
+                </div>
+              </div>
+              <div class="folio-stage">
+                <label
+                  ><input
+                    type="radio"
+                    aria-controls="milestone-19"
+                    name="folio-milestone"
+                  /><span class="folio-label">19 Sep</span
+                  ><span class="folio-stage-name">Print run</span></label
+                >
+                <div class="folio-entry" id="milestone-19">
+                  <h3>Run complete</h3>
+                  <p>All 240 sheets come off the press.</p>
+                </div>
+              </div>
+              <div class="folio-stage">
+                <label
+                  ><input
+                    type="radio"
+                    aria-controls="milestone-26"
+                    name="folio-milestone"
+                  /><span class="folio-label">26 Sep</span
+                  ><span class="folio-stage-name">Delivery</span></label
+                >
+                <div class="folio-entry" id="milestone-26">
+                  <h3>Account settled</h3>
+                  <p>The bound edition ships and the final payment clears.</p>
+                </div>
+              </div>
+            </fieldset>
+          </section>
+          <section
+            class="folio-letters"
+            id="letters"
+            aria-labelledby="letters-title"
+          >
+            <header>
+              <p class="folio-label">From the studios</p>
+              <h2 id="letters-title">Letters</h2>
+            </header>
+            <div
+              class="folio-letter-body"
+              aria-live="polite"
+              aria-atomic="true"
+            >
+              <figure data-letter-page="">
+                <blockquote>
+                  “I can book the press as soon as the deposit clears.”
+                </blockquote>
+                <figcaption>
+                  <cite>Iona Vey</cite
+                  ><span class="folio-label">Brindlefold</span>
+                </figcaption>
+              </figure>
+              <figure hidden="" data-letter-page="">
+                <blockquote>
+                  “One bill covered three sets of punches. I could see what
+                  belonged to each commission before I paid it.”
+                </blockquote>
+                <figcaption>
+                  <cite>Ada Marr</cite><span class="folio-label">Ternwick</span>
+                </figcaption>
+              </figure>
+              <figure hidden="" data-letter-page="">
+                <blockquote>
+                  “When the scenery came down, the crew had already been paid.
+                  For once, closing night was the last night of the job.”
+                </blockquote>
+                <figcaption>
+                  <cite>Mara Sol</cite
+                  ><span class="folio-label">Sablequay</span>
+                </figcaption>
+              </figure>
+            </div>
+            <div class="folio-paging">
+              <button
+                type="button"
+                aria-label="Previous studio letter"
+                data-step="-1"
+              >
+                ←</button
+              ><span class="folio-label" data-letter-count="">01 / 03</span
+              ><button
+                type="button"
+                aria-label="Next studio letter"
+                data-step="1"
+              >
+                →
+              </button>
+            </div>
+            <img
+              class="folio-correspondence"
+              src="./art/folio-letters.webp"
+              alt="An opened letter and broken wax seal on a limestone table."
+              loading="lazy"
+            />
+          </section>
+          <section class="field-journal" id="company" aria-labelledby="quote-heading">
+            <header class="journal-heading">
+              <p class="folio-label">From the studios</p>
+              <h2 id="quote-heading">Field notes</h2>
+            </header>
+            <div class="journal-stage">
+              <img class="journal-binding" src="./art/journal-binding.png" alt="" width="2200" height="1467" loading="lazy" decoding="async">
+              <div class="journal-curl" aria-hidden="true"><canvas class="journal-canvas"></canvas></div>
+              <div class="journal-transcript" aria-live="polite">
+                <article>
+                  <div class="journal-leaf journal-writing">
+                    <span class="journal-rule top" aria-hidden="true"></span>
+                    <span class="journal-rule bottom" aria-hidden="true"></span>
+                    <div class="journal-running"><span class="journal-wordmark" data-ink>folvra</span><span data-ink>Studio notes</span></div>
+                    <img class="journal-watermark" src="./art/studio-note.png" alt="" loading="lazy">
+                    <div class="journal-story">
+                      <h3 data-ink>Booking the press</h3>
+                      <blockquote data-ink>“I can book the press as soon as the client’s deposit clears.”</blockquote>
+                      <p data-ink>For the autumn edition, we split the advance between paper, print, and freight. I can see what is left for the next run before I place an order.</p>
+                    </div>
+                    <div class="journal-signature"><cite data-ink>Iona Vey</cite><span data-ink>Production lead, Brindlefold</span></div>
+                    <span class="journal-number" data-ink>01</span>
+                  </div>
+                  <figure class="journal-leaf journal-plate">
+                    <span class="journal-rule top" aria-hidden="true"></span>
+                    <span class="journal-rule bottom" aria-hidden="true"></span>
+                    <div class="journal-running"><span data-ink>Field notes</span><span data-ink>Brindlefold</span></div>
+                    <div class="journal-art">
+                      <img class="journal-scene" src="./art/field-studio.webp" alt="Iona Vey examines pigment proofs in the print studio." loading="lazy">
+                      <img class="journal-cutout" src="./art/journal-printmaker.png" alt="" loading="lazy">
+                    </div>
+                    <figcaption data-ink>Booking the press</figcaption>
+                    <span class="journal-number" data-ink>02</span>
+                  </figure>
+                </article>
+                <article hidden>
+                  <div class="journal-leaf journal-writing">
+                    <span class="journal-rule top" aria-hidden="true"></span>
+                    <span class="journal-rule bottom" aria-hidden="true"></span>
+                    <div class="journal-running"><span class="journal-wordmark" data-ink>folvra</span><span data-ink>Studio notes</span></div>
+                    <img class="journal-watermark" src="./art/studio-note.png" alt="" loading="lazy">
+                    <div class="journal-story">
+                      <h3 data-ink>A second impression</h3>
+                      <blockquote data-ink>“The paper order and the freight quote finally sit beside the same deposit.”</blockquote>
+                      <p data-ink>When the printer asks about a second run, I can give an answer from the project ledger.</p>
+                    </div>
+                    <div class="journal-signature"><cite data-ink>Iona Vey</cite><span data-ink>Production lead, Brindlefold</span></div>
+                    <span class="journal-number" data-ink>03</span>
+                  </div>
+                  <figure class="journal-leaf journal-plate">
+                    <span class="journal-rule top" aria-hidden="true"></span>
+                    <span class="journal-rule bottom" aria-hidden="true"></span>
+                    <div class="journal-running"><span data-ink>Field notes</span><span data-ink>Brindlefold</span></div>
+                    <div class="journal-art">
+                      <img class="journal-scene" src="./art/folio-edition.webp" alt="An edition comes off the press in a sunlit workshop." loading="lazy">
+                    </div>
+                    <figcaption data-ink>A second impression</figcaption>
+                    <span class="journal-number" data-ink>04</span>
+                  </figure>
+                </article>
+                <article hidden>
+                  <div class="journal-leaf journal-writing">
+                    <span class="journal-rule top" aria-hidden="true"></span>
+                    <span class="journal-rule bottom" aria-hidden="true"></span>
+                    <div class="journal-running"><span class="journal-wordmark" data-ink>folvra</span><span data-ink>Studio notes</span></div>
+                    <img class="journal-watermark" src="./art/studio-note.png" alt="" loading="lazy">
+                    <div class="journal-story">
+                      <h3 data-ink>Closing night</h3>
+                      <blockquote data-ink>“When the scenery came down, the crew had already been paid.”</blockquote>
+                      <p data-ink>For once, closing night was the last night of the job.</p>
+                    </div>
+                    <div class="journal-signature"><cite data-ink>Mara Sol</cite><span data-ink>Sablequay</span></div>
+                    <span class="journal-number" data-ink>05</span>
+                  </div>
+                  <figure class="journal-leaf journal-plate">
+                    <span class="journal-rule top" aria-hidden="true"></span>
+                    <span class="journal-rule bottom" aria-hidden="true"></span>
+                    <div class="journal-running"><span data-ink>Field notes</span><span data-ink>Sablequay</span></div>
+                    <div class="journal-art">
+                      <img class="journal-scene" src="./art/platform-ruins.webp" alt="A stone arcade frames the harbor at dusk." loading="lazy">
+                    </div>
+                    <figcaption data-ink>Closing night</figcaption>
+                    <span class="journal-number" data-ink>06</span>
+                  </figure>
+                </article>
+              </div>
+            </div>
+            <nav class="journal-paging" aria-label="Journal pages">
+              <button class="journal-turn" type="button" data-turn="-1" aria-label="Previous journal spread">
+                <span class="journal-arrow" aria-hidden="true"></span>Previous
+              </button>
+              <span class="folio-label" role="status" data-spread>01 / 03</span>
+              <button class="journal-turn" type="button" data-turn="1" aria-label="Next journal spread">
+                Next<span class="journal-arrow" aria-hidden="true"></span>
+              </button>
+            </nav>
+            <div class="journal-mobile-text" aria-hidden="true"></div>
+          </section>
+          <section
+            class="foundation"
+            data-scroll=""
+            data-scroll-css-progress=""
+            id="get-started"
+            aria-labelledby="foundation-title"
+          >
+            <div class="foundation-matrix ledger-light" aria-hidden="true">
+              <canvas></canvas>
+            </div>
+            <div class="foundation-art" aria-hidden="true">
+              <img
+                class="stone"
+                src="./art/foundation-stone.webp"
+                alt=""
+                loading="lazy"
+              /><canvas class="arch-assembly"></canvas><img
+                class="hand"
+                src="./art/foundation-hand.webp"
+                alt=""
+                loading="lazy"
+              />
+            </div>
+            <div class="foundation-copy motion-in">
+              <p class="overline">// Studio inquiries</p>
+              <h2
+                class="ink-title display"
+                id="foundation-title"
+                data-scroll=""
+              >
+                Let’s talk
+              </h2>
+              <p class="foundation-summary">
+                Tell us how your studio quotes, invoices, and pays
+                collaborators.<br class="desktop-break" />
+                We’ll help map your first project.
+              </p>
+              <button class="action-pill" data-dialog="contact">
+                <i aria-hidden="true"></i>Start a conversation
+              </button>
+            </div>
+          </section>
+          <footer
+            id="colophon"
+            class="site-footer folio-footer"
+            aria-labelledby="footer-title"
+          >
+            <div class="dock-paper" aria-hidden="true">
+              <svg
+                class="dock-print"
+                viewBox="0 0 2280 971"
+                preserveAspectRatio="none"
+                focusable="false"
+              >
+                <defs>
+                  <image
+                    id="dock-source"
+                    href="./art/folio-dock.webp"
+                    width="2280"
+                    height="971"
+                  ></image>
+                  <filter
+                    id="dock-wash"
+                    x="0"
+                    y="0"
+                    width="100%"
+                    height="100%"
+                    color-interpolation-filters="sRGB"
+                  >
+                    <feColorMatrix
+                      type="saturate"
+                      values="0"
+                      result="gray"
+                    ></feColorMatrix>
+                    <feGaussianBlur
+                      in="gray"
+                      stdDeviation="2.4"
+                      result="soft"
+                    ></feGaussianBlur>
+                    <feComposite
+                      in="gray"
+                      in2="soft"
+                      operator="arithmetic"
+                      k2="7.5"
+                      k3="-7.5"
+                      k4=".96"
+                      result="contours"
+                    ></feComposite>
+                    <feComponentTransfer in="gray" result="tone">
+                      <feFuncR
+                        type="table"
+                        tableValues=".16 .43 .71 .90 .98 1 1"
+                      ></feFuncR>
+                      <feFuncG
+                        type="table"
+                        tableValues=".16 .43 .71 .90 .98 1 1"
+                      ></feFuncG>
+                      <feFuncB
+                        type="table"
+                        tableValues=".16 .43 .71 .90 .98 1 1"
+                      ></feFuncB>
+                    </feComponentTransfer>
+                    <feBlend in="contours" in2="tone" mode="multiply"></feBlend>
+                    <feComponentTransfer>
+                      <feFuncR
+                        type="table"
+                        tableValues=".18 .51 .72 .87 .97"
+                      ></feFuncR>
+                      <feFuncG
+                        type="table"
+                        tableValues=".14 .42 .62 .78 .90"
+                      ></feFuncG>
+                      <feFuncB
+                        type="table"
+                        tableValues=".11 .32 .47 .62 .77"
+                      ></feFuncB>
+                    </feComponentTransfer>
+                  </filter>
+                  <filter id="dock-shadow" color-interpolation-filters="sRGB">
+                    <feColorMatrix
+                      values="-0.63 -2.15 -0.22 0 1.15  -0.63 -2.15 -0.22 0 1.15  -0.63 -2.15 -0.22 0 1.15  0 0 0 1 0"
+                    ></feColorMatrix>
+                  </filter>
+                  <mask
+                    id="dock-shadow-mask"
+                    maskUnits="userSpaceOnUse"
+                    x="0"
+                    y="0"
+                    width="2280"
+                    height="971"
+                  >
+                    <use href="#dock-source" filter="url(#dock-shadow)"></use>
+                  </mask>
+                  <pattern
+                    id="dock-hatch"
+                    width="43"
+                    height="23"
+                    patternUnits="userSpaceOnUse"
+                    patternTransform="rotate(-17)"
+                  >
+                    <path
+                      d="M-2 2q11 -.5 20 0t28 -.2 M-1 8l22 -.5m4 0 19 .3 M-1 13.2q19 .6 46 -.2 M5 18.8l15 -.4m5 0 16 .1"
+                      fill="none"
+                      stroke="#3a3024"
+                      stroke-width=".82"
+                    ></path>
+                  </pattern>
+                  <pattern
+                    id="dock-crosshatch"
+                    width="31"
+                    height="20"
+                    patternUnits="userSpaceOnUse"
+                    patternTransform="rotate(42)"
+                  >
+                    <path
+                      d="M0 1h31 M4 9l17 -.7m3 0h5 M0 16h12m6 .5h13"
+                      fill="none"
+                      stroke="#3f3427"
+                      stroke-width=".6"
+                    ></path>
+                  </pattern>
+                </defs>
+                <use href="#dock-source" filter="url(#dock-wash)"></use>
+                <g mask="url(#dock-shadow-mask)">
+                  <rect
+                    width="2280"
+                    height="971"
+                    fill="url(#dock-hatch)"
+                    opacity=".48"
+                  ></rect>
+                  <rect
+                    width="2280"
+                    height="971"
+                    fill="url(#dock-crosshatch)"
+                    opacity=".20"
+                  ></rect>
+                </g>
+              </svg>
+              <div class="deckle">
+                <i class="deckle-top"></i><i class="deckle-right"></i
+                ><i class="deckle-bottom"></i><i class="deckle-left"></i>
+              </div>
+            </div>
+            <div class="footer-lead">
+              <a class="wordmark" href="#home" aria-label="Folvra home"
+                ><img src="./art/wordmark.webp" alt="folvra" loading="lazy"
+              /></a>
+              <h2 id="footer-title" class="display ink-title">Good work</h2>
+              <button class="action-pill light" data-dialog="contact">
+                <i aria-hidden="true"></i>Start a conversation
+              </button>
+            </div>
+            <nav class="footer-directory" aria-label="Footer navigation">
+              <div>
+                <h3>// Workspace</h3>
+                <a href="#platform">Overview</a
+                ><a href="#accounts">Project Envelopes</a
+                ><a href="#payment">Client Deposits</a
+                ><a href="#cost-journal">Cost Journal</a
+                ><a href="#connectivity">Crew Handoffs</a>
+              </div>
+              <div>
+                <h3>// Studio</h3>
+                <a href="#company">Field Notes</a
+                ><a href="#letters">Studio Letters</a
+                ><a href="#edition-journal">One Edition</a
+                ><button data-dialog="contact">Contact</button>
+              </div>
+              <div>
+                <h3>// Explore</h3>
+                <a href="#home">Commission</a><a href="#solutions">Workflow</a
+                ><a href="#transfers">Cash flow</a>
+              </div>
+              <div>
+                <h3>// Visit</h3>
+                <button type="button" data-dialog="booking">Book a demo</button
+                ><button type="button" data-dialog="contact">
+                  Studio inquiry
+                </button>
+              </div>
+            </nav>
+            <ul class="social-list" aria-label="Social channels">
+              <li>
+                <a
+                  class="social-stamp"
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    viewBox="0 0 16 16"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"
+                    ></path></svg
+                  ><span>Instagram</span></a
+                >
+              </li>
+              <li>
+                <a
+                  class="social-stamp"
+                  href="https://x.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    viewBox="0 0 16 16"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z"
+                    ></path></svg
+                  ><span>X</span></a
+                >
+              </li>
+              <li>
+                <a
+                  class="social-stamp"
+                  href="https://www.youtube.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    viewBox="0 0 16 16"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M8.051 1.999h.089c.822.003 4.987.033 6.11.335a2.01 2.01 0 0 1 1.415 1.42c.101.38.172.883.22 1.402l.01.104.022.26.008.104c.065.914.073 1.77.074 1.957v.075c-.001.194-.01 1.108-.082 2.06l-.008.105-.009.104c-.05.572-.124 1.14-.235 1.558a2.01 2.01 0 0 1-1.415 1.42c-1.16.312-5.569.334-6.18.335h-.142c-.309 0-1.587-.006-2.927-.052l-.17-.006-.087-.004-.171-.007-.171-.007c-1.11-.049-2.167-.128-2.654-.26a2.01 2.01 0 0 1-1.415-1.419c-.111-.417-.185-.986-.235-1.558L.09 9.82l-.008-.104A31 31 0 0 1 0 7.68v-.123c.002-.215.01-.958.064-1.778l.007-.103.003-.052.008-.104.022-.26.01-.104c.048-.519.119-1.023.22-1.402a2.01 2.01 0 0 1 1.415-1.42c.487-.13 1.544-.21 2.654-.26l.17-.007.172-.006.086-.003.171-.007A100 100 0 0 1 7.858 2zM6.4 5.209v4.818l4.157-2.408z"
+                    ></path></svg
+                  ><span>YouTube</span></a
+                >
+              </li>
+              <li>
+                <a
+                  class="social-stamp"
+                  href="https://www.facebook.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    viewBox="0 0 16 16"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"
+                    ></path></svg
+                  ><span>Facebook</span></a
+                >
+              </li>
+              <li>
+                <a
+                  class="social-stamp"
+                  href="https://www.linkedin.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    viewBox="0 0 16 16"
+                    width="16"
+                    height="16"
+                    fill="currentColor"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path
+                      d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                    ></path></svg
+                  ><span>LinkedIn</span></a
+                >
+              </li>
+            </ul>
+          </footer>
+        </div>
+      </main>
+    </div>
+    <dialog id="local-dialog" aria-labelledby="dialog-title">
+      <div class="dialog-inner">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+        <p class="overline">
+          Folvra // <span id="dialog-label">Demo workspace</span>
+        </p>
+        <h2 id="dialog-title"></h2>
+        <section class="login-content">
+          <p>Open the sample books for Brindlefold’s autumn print run.</p>
+          <button class="dialog-action" id="open-portfolio">
+            Open the ledger <span>↗</span>
+          </button>
+        </section>
+        <form class="contact-content" hidden>
+          <label for="studio-name">Studio name</label
+          ><input
+            id="studio-name"
+            name="studio"
+            autocomplete="organization"
+            maxlength="100"
+          /><label for="contact-email">Contact email</label
+          ><input
+            id="contact-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+          /><label for="inquiry">Your inquiry</label
+          ><textarea id="inquiry" name="message" rows="4" required=""></textarea>
+          <p class="draft-note">Save a draft on this device.</p>
+          <button type="submit" class="dialog-action">
+            Save draft <span>↗</span></button
+          ><button
+            class="dialog-action secondary-action"
+            type="button"
+            id="download-inquiry"
+          >
+            Download inquiry
+          </button>
+          <p class="save-status" role="status"></p>
+        </form>
+        <form class="booking-content" hidden>
+          <label for="session-start">Local date and time</label
+          ><input id="session-start" type="datetime-local" required />
+          <p class="draft-note">
+            Save a 20-minute self-guided session to your calendar.
+          </p>
+          <button class="dialog-action" type="submit">Add to calendar</button>
+          <p class="save-status" role="status"></p>
+        </form>
+      </div>
+    </dialog>
+
+    <script src="./vendor/scroll.min.js"></script>
+    <script src="./vendor/three.min.js"></script>
+    <script src="./script.js"></script>
+    <script src="./arch.js"></script>
+    <script src="./journal.js"></script>
+  </body>
+</html>
